@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Graph analysis of the Berlin S-Bahn and U-Bahn network from the VBB GTFS feed"
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
     "pandas>=2.0",
     "networkx>=3.0",

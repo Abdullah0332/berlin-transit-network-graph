@@ -41,7 +41,7 @@ Dijkstra on the line graph, then the path is cut into legs, one per line.
 
 ## How to run
 
-Python 3.10 or newer. Everything below was run on Python 3.13.
+Python 3.11 or newer. Everything below was run on Python 3.13.
 
 ```bash
 python -m venv .venv
@@ -168,7 +168,7 @@ Where several lines share a track and take the same time, the leg names one of t
 - Tram, bus, regional rail and ferry. The `--modes` option accepts them and the loader has their route types, but only the S-Bahn and U-Bahn network was built and checked. To run: `transit-graph build --date 2027-02-10 --modes sbahn ubahn tram --agency`. Expect several thousand stations with bus included, and a much slower `analyze`, because closure impact runs one all-pairs Dijkstra per station.
 - Other service dates. Only one Wednesday was built. A Saturday or a night network needs another `build --date`.
 - The download script against the live server. The feed in `data/raw/` was fetched once on 2026-12-19 and not downloaded a second time. The URL in `scripts/download_gtfs.py` was checked and still redirects to a zip of the same size (80,044,679 bytes).
-- Python 3.10 to 3.12. `pyproject.toml` allows them, but the tests ran on 3.13 only.
+- Python 3.11, 3.12 and 3.14. `pyproject.toml` allows them, but the tests ran on 3.13 (locally) and 3.15 (locally and in GitHub Actions) only.
 
 ## Limitations
 
