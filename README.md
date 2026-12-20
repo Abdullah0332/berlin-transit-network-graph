@@ -169,7 +169,6 @@ Where several lines share a track and take the same time, the leg names one of t
 - Other service dates. Only one Wednesday was built. A Saturday or a night network needs another `build --date`.
 - The download script against the live server. The feed in `data/raw/` was fetched once on 2026-12-19 and not downloaded a second time. The URL in `scripts/download_gtfs.py` was checked and still redirects to a zip of the same size (80,044,679 bytes).
 - Python 3.10 to 3.12. `pyproject.toml` allows them, but the tests ran on 3.13 only.
-- The GitHub Actions workflow. It is written but has not run, because the repository has not been pushed.
 
 ## Limitations
 
