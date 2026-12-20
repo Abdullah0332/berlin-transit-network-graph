@@ -1,0 +1,43 @@
+{
+  "feed": "vbb-gtfs.zip",
+  "service_date": "2027-02-10",
+  "modes": [
+    "sbahn",
+    "ubahn"
+  ],
+  "agencies": [
+    "S-Bahn Berlin",
+    "Berliner Verkehrsbetriebe"
+  ],
+  "min_trips": 10,
+  "trips": 7076,
+  "stop_times": 155229,
+  "stations": 311,
+  "lines": [
+    "S1",
+    "S15",
+    "S2",
+    "S25",
+    "S26",
+    "S3",
+    "S41",
+    "S42",
+    "S46",
+    "S47",
+    "S5",
+    "S7",
+    "S75",
+    "S8",
+    "S85",
+    "S9",
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9"
+  ]
+}

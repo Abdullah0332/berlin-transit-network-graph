@@ -1,0 +1,8 @@
+{
+  "stations": 311,
+  "station_edges": 361,
+  "lines": 25,
+  "connected_components": 1,
+  "articulation_stations": 128,
+  "transfer_penalty_s": 300.0
+}

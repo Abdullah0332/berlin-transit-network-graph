@@ -1,0 +1,10 @@
+"route_id","service_id","trip_id"
+"R1",WK,T1
+"R1",WK,T2
+"R2",WK,T3
+"R2",WK,T4
+"R3",X,T5
+"R1",WE,T6
+"R1",WKR,T7
+"RB",WK,T8
+"RX",WK,T9

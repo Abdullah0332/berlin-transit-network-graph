@@ -1,0 +1,129 @@
+station_id,name,components,cut_off
+de:11000:900160004,S+U Lichtenberg Bhf (Berlin),2,33
+de:11000:900175001,S+U Wuhletal (Berlin),3,17
+de:11000:900191001,S Baumschulenweg (Berlin),2,15
+de:11000:900058101,S Südkreuz Bhf (Berlin),2,14
+de:11000:900192001,S Schöneweide Bhf (Berlin),3,14
+de:11000:900058102,S Priesterweg (Berlin),3,13
+de:11000:900193001,S Johannisthal (Berlin),2,11
+de:11000:900120003,S Ostkreuz Bhf (Berlin),2,10
+de:11000:900175002,S Kaulsdorf (Berlin),2,10
+de:11000:900193002,S Adlershof (Berlin),3,10
+de:11000:900020201,S+U Jungfernheide Bhf (Berlin),2,9
+de:11000:900078201,S+U Neukölln (Berlin),2,9
+de:11000:900160001,S Rummelsburg (Berlin),2,9
+de:11000:900171002,S Friedrichsfelde Ost (Berlin),2,9
+de:11000:900176001,S Mahlsdorf Bhf (Berlin),2,9
+de:11000:900018101,U Jakob-Kaiser-Platz (Berlin),2,8
+de:11000:900045102,S+U Heidelberger Platz (Berlin),2,8
+de:11000:900080202,U Grenzallee (Berlin),2,8
+de:11000:900160002,S Betriebsbahnhof Rummelsburg (Berlin),2,8
+de:11000:900171003,S Springpfuhl (Berlin),3,8
+de:12064:900320026,S Birkenstein,2,8
+de:11000:900018102,U Halemweg (Berlin),2,7
+de:11000:900045101,U Rüdesheimer Platz (Berlin),2,7
+de:11000:900080201,U Blaschkoallee (Berlin),2,7
+de:11000:900162001,S Karlshorst (Berlin),2,7
+de:12064:900320008,S Hoppegarten,2,7
+de:11000:900024102,S Westkreuz (Berlin),2,6
+de:11000:900024201,U Bismarckstr. (Berlin),2,6
+de:11000:900035101,U Siemensdamm (Berlin),2,6
+de:11000:900051202,U Breitenbachplatz (Berlin),2,6
+de:11000:900068301,S Attilastr. (Berlin),2,6
+de:11000:900080401,U Parchimer Allee (Berlin),2,6
+de:11000:900142001,S Blankenburg (Berlin),2,6
+de:11000:900180002,S Wuhlheide (Berlin),2,6
+de:12064:900320007,S Neuenhagen (b Berlin),2,6
+de:11000:900022101,U Sophie-Charlotte-Platz (Berlin),2,5
+de:11000:900025423,S Messe Süd (Berlin),2,5
+de:11000:900036101,U Rohrdamm (Berlin),2,5
+de:11000:900051302,U Podbielskiallee (Berlin),2,5
+de:11000:900063452,S Südende (Berlin),2,5
+de:11000:900068201,S+U Tempelhof (Berlin),2,5
+de:11000:900073101,S Marienfelde (Berlin),2,5
+de:11000:900080402,U Britz-Süd (Berlin),2,5
+de:11000:900096458,S+U Karl-Bonhoeffer-Nervenklinik (Berlin),2,5
+de:11000:900143001,S Karow Bhf (Berlin),2,5
+de:11000:900175004,U Kaulsdorf-Nord (Berlin),2,5
+de:11000:900180001,S Köpenick (Berlin),2,5
+de:12064:900320006,S Fredersdorf,2,5
+de:11000:900009102,U Leopoldplatz (Berlin),2,4
+de:11000:900026105,S Heerstr. (Berlin),2,4
+de:11000:900026202,U Kaiserdamm (Berlin),2,4
+de:11000:900034101,U Paulsternstr. (Berlin),2,4
+de:11000:900051303,U Dahlem-Dorf (Berlin),2,4
+de:11000:900052201,S Nikolassee (Berlin),2,4
+de:11000:900067221,S Lankwitz (Berlin),2,4
+de:11000:900068202,U Alt-Tempelhof (Berlin),2,4
+de:11000:900072101,S Buckower Chaussee (Berlin),2,4
+de:11000:900082202,U Johannisthaler Chaussee (Berlin),2,4
+de:11000:900096405,S Eichborndamm (Berlin),2,4
+de:11000:900135001,S Buch (Berlin),2,4
+de:11000:900170005,S Poelchaustr. (Berlin),2,4
+de:11000:900175005,U Kienberg (Gärten der Welt) (Berlin),2,4
+de:11000:900182001,S Hirschgarten (Berlin),2,4
+de:11000:900186001,S Grünau (Berlin),2,4
+de:11000:900195510,S Altglienicke (Berlin),2,4
+de:12064:900320005,S Petershagen Nord,2,4
+de:12065:900200009,S Hohen Neuendorf,2,4
+de:11000:900009103,U Seestr. (Berlin),2,3
+de:11000:900025321,S Olympiastadion (Berlin),2,3
+de:11000:900026201,U Theodor-Heuss-Platz (Berlin),2,3
+de:11000:900034102,U Haselhorst (Berlin),2,3
+de:11000:900051201,U Freie Universität (Thielplatz) (Berlin),2,3
+de:11000:900053301,S Wannsee Bhf (Berlin),2,3
+de:11000:900064301,S Lichterfelde Ost Bhf (Berlin),2,3
+de:11000:900068302,U Kaiserin-Augusta-Str. (Berlin),2,3
+de:11000:900074202,S Schichauweg (Berlin),2,3
+de:11000:900082201,U Lipschitzallee (Berlin),2,3
+de:11000:900089303,S Tegel (Berlin),2,3
+de:11000:900170001,S Marzahn (Berlin),2,3
+de:11000:900175006,U Cottbusser Platz (Berlin),2,3
+de:11000:900182002,S Friedrichshagen (Berlin),2,3
+de:11000:900196001,S Grünbergallee (Berlin),2,3
+de:12060:900350162,S Röntgental,2,3
+de:12061:900260004,S Eichwalde,2,3
+de:12064:900320004,S Strausberg Bhf,2,3
+de:12065:900200008,S Birkenwerder Bhf,2,3
+de:11000:900011101,U Rehberge (Berlin),2,2
+de:11000:900025424,S Pichelsberg (Berlin),2,2
+de:11000:900026101,U Neu-Westend (Berlin),2,2
+de:11000:900033101,U Zitadelle (Berlin),2,2
+de:11000:900051301,U Oskar-Helene-Heim (Berlin),2,2
+de:11000:900064256,S Osdorfer Str. (Berlin),2,2
+de:11000:900069271,U Ullsteinstr. (Berlin),2,2
+de:11000:900074201,S Lichtenrade (Berlin),2,2
+de:11000:900083102,U Wutzkyallee (Berlin),2,2
+de:11000:900091205,S Schulzendorf (Berlin),2,2
+de:11000:900152002,S Gehrenseestr. (Berlin),2,2
+de:11000:900170002,S Raoul-Wallenberg-Str. (Berlin),2,2
+de:11000:900175007,U Hellersdorf (Berlin),2,2
+de:11000:900183001,S Rahnsdorf (Berlin),2,2
+de:12054:900230003,S Griebnitzsee Bhf,2,2
+de:12060:900350163,S Zepernick,2,2
+de:12061:900260003,S Zeuthen,2,2
+de:12061:900260005,S Schönefeld (bei Berlin),2,2
+de:12064:900320003,S Hegermühle,2,2
+de:12065:900200007,S Borgsdorf,2,2
+de:11000:900011102,U Afrikanische Str. (Berlin),2,1
+de:11000:900023203,U Kurfürstendamm (Berlin),2,1
+de:11000:900025203,U Olympia-Stadion (Berlin),2,1
+de:11000:900029301,U Altstadt Spandau (Berlin),2,1
+de:11000:900030202,S Stresow (Berlin),2,1
+de:11000:900050282,U Onkel Toms Hütte (Berlin),2,1
+de:11000:900064201,S Lichterfelde Süd (Berlin),2,1
+de:11000:900070101,U Westphalweg (Berlin),2,1
+de:11000:900083101,U Zwickauer Damm (Berlin),2,1
+de:11000:900091203,S Heiligensee (Berlin),2,1
+de:11000:900152001,S Hohenschönhausen Bhf (Berlin),2,1
+de:11000:900170003,S Mehrower Allee (Berlin),2,1
+de:11000:900175015,U Louis-Lewin-Str. (Berlin),2,1
+de:11000:900183002,S Wilhelmshagen (Berlin),2,1
+de:11000:900192002,S Oberspree (Berlin),2,1
+de:12054:900230000,S Babelsberg,2,1
+de:12060:900350161,S Bernau-Friedenstal,2,1
+de:12061:900260002,S Wildau,2,1
+de:12061:900260080,S Waßmannsdorf,2,1
+de:12064:900320002,S Strausberg Stadt,2,1
+de:12065:900200006,S Lehnitz,2,1
+de:12072:900245028,S Mahlow,2,1

@@ -1,0 +1,312 @@
+station_id,name,disconnected_pairs,delayed_pairs,mean_delay_min,total_delay_h
+de:11000:900160004,S+U Lichtenberg Bhf (Berlin),9141,58,6.18,5.97
+de:11000:900175001,S+U Wuhletal (Berlin),5047,4,4.75,0.32
+de:11000:900191001,S Baumschulenweg (Berlin),4425,125,1.16,2.42
+de:11000:900192001,S Schöneweide Bhf (Berlin),4168,0,0.00,0.00
+de:11000:900058101,S Südkreuz Bhf (Berlin),4144,4187,6.71,468.04
+de:11000:900058102,S Priesterweg (Berlin),3903,0,0.00,0.00
+de:11000:900193001,S Johannisthal (Berlin),3289,0,0.00,0.00
+de:11000:900193002,S Adlershof (Berlin),3025,0,0.00,0.00
+de:11000:900120003,S Ostkreuz Bhf (Berlin),3000,9347,7.75,1207.36
+de:11000:900175002,S Kaulsdorf (Berlin),3000,0,0.00,0.00
+de:11000:900078201,S+U Neukölln (Berlin),2709,5790,7.97,768.66
+de:11000:900171002,S Friedrichsfelde Ost (Berlin),2709,3871,7.05,454.95
+de:11000:900020201,S+U Jungfernheide Bhf (Berlin),2709,2522,5.10,214.49
+de:11000:900160001,S Rummelsburg (Berlin),2709,0,0.00,0.00
+de:11000:900176001,S Mahlsdorf Bhf (Berlin),2709,0,0.00,0.00
+de:11000:900171003,S Springpfuhl (Berlin),2431,0,0.00,0.00
+de:11000:900045102,S+U Heidelberger Platz (Berlin),2416,1675,7.15,199.60
+de:11000:900018101,U Jakob-Kaiser-Platz (Berlin),2416,0,0.00,0.00
+de:11000:900080202,U Grenzallee (Berlin),2416,0,0.00,0.00
+de:11000:900160002,S Betriebsbahnhof Rummelsburg (Berlin),2416,0,0.00,0.00
+de:12064:900320026,S Birkenstein,2416,0,0.00,0.00
+de:11000:900018102,U Halemweg (Berlin),2121,0,0.00,0.00
+de:11000:900045101,U Rüdesheimer Platz (Berlin),2121,0,0.00,0.00
+de:11000:900080201,U Blaschkoallee (Berlin),2121,0,0.00,0.00
+de:11000:900162001,S Karlshorst (Berlin),2121,0,0.00,0.00
+de:12064:900320008,S Hoppegarten,2121,0,0.00,0.00
+de:11000:900024102,S Westkreuz (Berlin),1824,2788,10.03,466.28
+de:11000:900024201,U Bismarckstr. (Berlin),1824,1818,6.41,194.17
+de:11000:900142001,S Blankenburg (Berlin),1824,998,10.81,179.74
+de:11000:900035101,U Siemensdamm (Berlin),1824,0,0.00,0.00
+de:11000:900051202,U Breitenbachplatz (Berlin),1824,0,0.00,0.00
+de:11000:900068301,S Attilastr. (Berlin),1824,0,0.00,0.00
+de:11000:900080401,U Parchimer Allee (Berlin),1824,0,0.00,0.00
+de:11000:900180002,S Wuhlheide (Berlin),1824,0,0.00,0.00
+de:12064:900320007,S Neuenhagen (b Berlin),1824,0,0.00,0.00
+de:11000:900068201,S+U Tempelhof (Berlin),1525,5439,6.31,572.45
+de:11000:900096458,S+U Karl-Bonhoeffer-Nervenklinik (Berlin),1525,587,4.89,47.81
+de:11000:900022101,U Sophie-Charlotte-Platz (Berlin),1525,0,0.00,0.00
+de:11000:900025423,S Messe Süd (Berlin),1525,0,0.00,0.00
+de:11000:900036101,U Rohrdamm (Berlin),1525,0,0.00,0.00
+de:11000:900051302,U Podbielskiallee (Berlin),1525,0,0.00,0.00
+de:11000:900063452,S Südende (Berlin),1525,0,0.00,0.00
+de:11000:900073101,S Marienfelde (Berlin),1525,0,0.00,0.00
+de:11000:900080402,U Britz-Süd (Berlin),1525,0,0.00,0.00
+de:11000:900143001,S Karow Bhf (Berlin),1525,0,0.00,0.00
+de:11000:900175004,U Kaulsdorf-Nord (Berlin),1525,0,0.00,0.00
+de:11000:900180001,S Köpenick (Berlin),1525,0,0.00,0.00
+de:12064:900320006,S Fredersdorf,1525,0,0.00,0.00
+de:11000:900009102,U Leopoldplatz (Berlin),1224,1431,4.16,99.26
+de:11000:900052201,S Nikolassee (Berlin),1224,178,5.03,14.92
+de:12065:900200009,S Hohen Neuendorf,1224,40,8.92,5.95
+de:11000:900026105,S Heerstr. (Berlin),1224,0,0.00,0.00
+de:11000:900026202,U Kaiserdamm (Berlin),1224,0,0.00,0.00
+de:11000:900034101,U Paulsternstr. (Berlin),1224,0,0.00,0.00
+de:11000:900051303,U Dahlem-Dorf (Berlin),1224,0,0.00,0.00
+de:11000:900067221,S Lankwitz (Berlin),1224,0,0.00,0.00
+de:11000:900068202,U Alt-Tempelhof (Berlin),1224,0,0.00,0.00
+de:11000:900072101,S Buckower Chaussee (Berlin),1224,0,0.00,0.00
+de:11000:900082202,U Johannisthaler Chaussee (Berlin),1224,0,0.00,0.00
+de:11000:900096405,S Eichborndamm (Berlin),1224,0,0.00,0.00
+de:11000:900135001,S Buch (Berlin),1224,0,0.00,0.00
+de:11000:900170005,S Poelchaustr. (Berlin),1224,0,0.00,0.00
+de:11000:900175005,U Kienberg (Gärten der Welt) (Berlin),1224,0,0.00,0.00
+de:11000:900182001,S Hirschgarten (Berlin),1224,0,0.00,0.00
+de:11000:900186001,S Grünau (Berlin),1224,0,0.00,0.00
+de:11000:900195510,S Altglienicke (Berlin),1224,0,0.00,0.00
+de:12064:900320005,S Petershagen Nord,1224,0,0.00,0.00
+de:11000:900009103,U Seestr. (Berlin),921,0,0.00,0.00
+de:11000:900025321,S Olympiastadion (Berlin),921,0,0.00,0.00
+de:11000:900026201,U Theodor-Heuss-Platz (Berlin),921,0,0.00,0.00
+de:11000:900034102,U Haselhorst (Berlin),921,0,0.00,0.00
+de:11000:900051201,U Freie Universität (Thielplatz) (Berlin),921,0,0.00,0.00
+de:11000:900053301,S Wannsee Bhf (Berlin),921,0,0.00,0.00
+de:11000:900064301,S Lichterfelde Ost Bhf (Berlin),921,0,0.00,0.00
+de:11000:900068302,U Kaiserin-Augusta-Str. (Berlin),921,0,0.00,0.00
+de:11000:900074202,S Schichauweg (Berlin),921,0,0.00,0.00
+de:11000:900082201,U Lipschitzallee (Berlin),921,0,0.00,0.00
+de:11000:900089303,S Tegel (Berlin),921,0,0.00,0.00
+de:11000:900170001,S Marzahn (Berlin),921,0,0.00,0.00
+de:11000:900175006,U Cottbusser Platz (Berlin),921,0,0.00,0.00
+de:11000:900182002,S Friedrichshagen (Berlin),921,0,0.00,0.00
+de:11000:900196001,S Grünbergallee (Berlin),921,0,0.00,0.00
+de:12060:900350162,S Röntgental,921,0,0.00,0.00
+de:12061:900260004,S Eichwalde,921,0,0.00,0.00
+de:12064:900320004,S Strausberg Bhf,921,0,0.00,0.00
+de:12065:900200008,S Birkenwerder Bhf,921,0,0.00,0.00
+de:11000:900011101,U Rehberge (Berlin),616,0,0.00,0.00
+de:11000:900025424,S Pichelsberg (Berlin),616,0,0.00,0.00
+de:11000:900026101,U Neu-Westend (Berlin),616,0,0.00,0.00
+de:11000:900033101,U Zitadelle (Berlin),616,0,0.00,0.00
+de:11000:900051301,U Oskar-Helene-Heim (Berlin),616,0,0.00,0.00
+de:11000:900064256,S Osdorfer Str. (Berlin),616,0,0.00,0.00
+de:11000:900069271,U Ullsteinstr. (Berlin),616,0,0.00,0.00
+de:11000:900074201,S Lichtenrade (Berlin),616,0,0.00,0.00
+de:11000:900083102,U Wutzkyallee (Berlin),616,0,0.00,0.00
+de:11000:900091205,S Schulzendorf (Berlin),616,0,0.00,0.00
+de:11000:900152002,S Gehrenseestr. (Berlin),616,0,0.00,0.00
+de:11000:900170002,S Raoul-Wallenberg-Str. (Berlin),616,0,0.00,0.00
+de:11000:900175007,U Hellersdorf (Berlin),616,0,0.00,0.00
+de:11000:900183001,S Rahnsdorf (Berlin),616,0,0.00,0.00
+de:12054:900230003,S Griebnitzsee Bhf,616,0,0.00,0.00
+de:12060:900350163,S Zepernick,616,0,0.00,0.00
+de:12061:900260003,S Zeuthen,616,0,0.00,0.00
+de:12061:900260005,S Schönefeld (bei Berlin),616,0,0.00,0.00
+de:12064:900320003,S Hegermühle,616,0,0.00,0.00
+de:12065:900200007,S Borgsdorf,616,0,0.00,0.00
+de:11000:900023203,U Kurfürstendamm (Berlin),309,2249,4.96,185.92
+de:11000:900011102,U Afrikanische Str. (Berlin),309,0,0.00,0.00
+de:11000:900025203,U Olympia-Stadion (Berlin),309,0,0.00,0.00
+de:11000:900029301,U Altstadt Spandau (Berlin),309,0,0.00,0.00
+de:11000:900030202,S Stresow (Berlin),309,0,0.00,0.00
+de:11000:900050282,U Onkel Toms Hütte (Berlin),309,0,0.00,0.00
+de:11000:900064201,S Lichterfelde Süd (Berlin),309,0,0.00,0.00
+de:11000:900070101,U Westphalweg (Berlin),309,0,0.00,0.00
+de:11000:900083101,U Zwickauer Damm (Berlin),309,0,0.00,0.00
+de:11000:900091203,S Heiligensee (Berlin),309,0,0.00,0.00
+de:11000:900152001,S Hohenschönhausen Bhf (Berlin),309,0,0.00,0.00
+de:11000:900170003,S Mehrower Allee (Berlin),309,0,0.00,0.00
+de:11000:900175015,U Louis-Lewin-Str. (Berlin),309,0,0.00,0.00
+de:11000:900183002,S Wilhelmshagen (Berlin),309,0,0.00,0.00
+de:11000:900192002,S Oberspree (Berlin),309,0,0.00,0.00
+de:12054:900230000,S Babelsberg,309,0,0.00,0.00
+de:12060:900350161,S Bernau-Friedenstal,309,0,0.00,0.00
+de:12061:900260002,S Wildau,309,0,0.00,0.00
+de:12061:900260080,S Waßmannsdorf,309,0,0.00,0.00
+de:12064:900320002,S Strausberg Stadt,309,0,0.00,0.00
+de:12065:900200006,S Lehnitz,309,0,0.00,0.00
+de:12072:900245028,S Mahlow,309,0,0.00,0.00
+de:11000:900130002,S+U Pankow (Berlin),0,3372,31.94,1795.16
+de:11000:900130001,S Pankow-Heinersdorf (Berlin),0,3054,31.27,1591.43
+de:11000:900007102,S+U Gesundbrunnen Bhf (Berlin),0,9493,9.08,1436.72
+de:11000:900190001,S Treptower Park (Berlin),0,6857,9.51,1087.16
+de:11000:900100003,S+U Alexanderplatz Bhf (Berlin),0,8169,7.78,1059.51
+de:11000:900001201,S+U Westhafen (Berlin),0,6175,9.12,938.94
+de:11000:900110011,S Bornholmer Str. (Berlin),0,7600,7.33,928.85
+de:11000:900100001,S+U Friedrichstr. Bhf (Berlin),0,7824,6.26,816.92
+de:11000:900054104,S Schöneberg (Berlin),0,5966,7.60,755.21
+de:11000:900023201,S+U Zoologischer Garten Bhf (Berlin),0,6303,7.16,752.42
+de:11000:900120001,S+U Frankfurter Allee (Berlin),0,7039,6.29,737.96
+de:11000:900009104,S+U Wedding (Berlin),0,6292,6.79,712.45
+de:11000:900110001,S+U Schönhauser Allee (Berlin),0,5535,7.03,648.09
+de:11000:900079221,S+U Hermannstr. (Berlin),0,5897,6.34,623.22
+de:11000:900096101,S+U Wittenau (Berlin),0,2274,15.91,603.11
+de:11000:900044202,S+U Bundesplatz (Berlin),0,4602,7.43,570.07
+de:11000:900160003,S Nöldnerplatz (Berlin),0,6538,5.17,563.61
+de:11000:900100020,S+U Potsdamer Platz Bhf (Berlin),0,4297,7.35,526.47
+de:11000:900120004,S+U Warschauer Str. (Berlin),0,5241,5.98,522.34
+de:11000:900020202,S Beusselstr. (Berlin),0,3842,8.01,512.98
+de:11000:900100004,S+U Jannowitzbrücke (Berlin),0,5296,5.76,508.21
+de:11000:900058103,S+U Yorckstr. (Berlin),0,4564,6.55,497.98
+de:11000:900110002,S Prenzlauer Allee (Berlin),0,4501,6.50,487.42
+de:11000:900110012,S Storkower Str. (Berlin),0,4452,6.30,467.54
+de:11000:900110003,S Greifswalder Str. (Berlin),0,4432,6.25,461.47
+de:11000:900110004,S Landsberger Allee (Berlin),0,4416,6.18,454.96
+de:11000:900094101,S Waidmannslust (Berlin),0,1945,13.96,452.66
+de:11000:900062202,S+U Rathaus Steglitz (Berlin),0,1894,13.94,440.01
+de:11000:900171001,S Biesdorf (Berlin),0,3773,6.77,425.77
+de:11000:900012101,S Anhalter Bahnhof (Berlin),0,3204,7.81,417.10
+de:11000:900085201,S Schönholz (Berlin),0,3830,6.26,399.47
+de:11000:900100025,S+U Brandenburger Tor (Berlin),0,3529,6.57,386.41
+de:11000:900012103,U Hallesches Tor (Berlin),0,3925,5.77,377.65
+de:11000:900017101,U Mehringdamm (Berlin),0,3420,6.41,365.62
+de:11000:900054105,S+U Innsbrucker Platz (Berlin),0,3860,5.66,363.87
+de:11000:900191002,S Plänterwald (Berlin),0,2474,8.66,357.22
+de:11000:900077106,S Sonnenallee (Berlin),0,4148,5.05,349.17
+de:11000:900017104,U Möckernbrücke (Berlin),0,3838,5.45,348.47
+de:11000:900044201,U Berliner Str. (Berlin),0,3901,5.27,342.79
+de:11000:900009202,U Osloer Str. (Berlin),0,2516,7.90,331.29
+de:11000:900093201,S Hermsdorf (Berlin),0,1654,11.86,326.95
+de:11000:900066102,S Botanischer Garten (Berlin),0,1493,12.75,317.15
+de:11000:900100011,U Stadtmitte (Berlin),0,3018,6.24,313.74
+de:11000:900041101,U Fehrbelliner Platz (Berlin),0,3068,6.13,313.33
+de:11000:900100007,S Oranienburger Str. (Berlin),0,2877,6.47,310.32
+de:11000:900013102,U Kottbusser Tor (Berlin),0,3073,6.01,307.94
+de:11000:900003201,S+U Berlin Hauptbahnhof,0,3003,6.06,303.34
+de:11000:900120005,S Ostbahnhof (Berlin),0,3791,4.75,300.26
+de:11000:900077155,S Köllnische Heide (Berlin),0,2338,7.65,297.94
+de:11000:900008101,S Humboldthain (Berlin),0,2654,6.62,292.72
+de:11000:900007104,S Nordbahnhof (Berlin),0,2726,6.39,290.42
+de:11000:900048101,S Grunewald (Berlin),0,1495,10.60,264.12
+de:11000:900003102,S Bellevue (Berlin),0,2737,5.76,262.55
+de:11000:900078101,U Hermannplatz (Berlin),0,2665,5.86,260.42
+de:11000:900100513,U Unter den Linden (Berlin),0,3121,4.84,251.55
+de:11000:900003103,S Tiergarten (Berlin),0,2628,5.72,250.48
+de:11000:900042101,U Spichernstr. (Berlin),0,2796,5.25,244.58
+de:11000:900085202,U Franz-Neumann-Platz (Berlin),0,2004,7.14,238.34
+de:11000:900161512,U Friedrichsfelde (Berlin),0,2272,6.28,237.70
+de:11000:900024203,S Savignyplatz (Berlin),0,2094,6.77,236.43
+de:11000:900017103,U Gleisdreieck (Berlin),0,2577,5.37,230.70
+de:11000:900092201,S Frohnau (Berlin),0,1362,10.01,227.33
+de:11000:900100002,S Hackescher Markt (Berlin),0,3214,4.23,226.46
+de:11000:900055102,U Bayerischer Platz (Berlin),0,2629,5.02,219.84
+de:11000:900066101,S Lichterfelde West (Berlin),0,1205,10.89,218.62
+de:11000:900084101,S Wilhelmsruh (Berlin),0,2172,6.03,218.35
+de:11000:900024101,S Charlottenburg Bhf (Berlin),0,1949,6.53,212.19
+de:11000:900019204,U Mierendorffplatz (Berlin),0,1994,6.25,207.55
+de:11000:900003101,U Hansaplatz (Berlin),0,2179,5.63,204.57
+de:11000:900022202,U Richard-Wagner-Platz (Berlin),0,1966,6.23,204.22
+de:11000:900160005,U Magdalenenstr. (Berlin),0,2828,4.28,201.80
+de:11000:900023101,U Ernst-Reuter-Platz (Berlin),0,1715,6.98,199.42
+de:11000:900060101,S Friedenau (Berlin),0,1840,6.47,198.54
+de:11000:900056102,U Nollendorfplatz (Berlin),0,2268,5.21,196.96
+de:11000:900002201,U Birkenstr. (Berlin),0,2058,5.71,195.84
+de:11000:900003104,U Turmstr. (Berlin),0,2084,5.60,194.49
+de:11000:900044101,S Hohenzollerndamm (Berlin),0,1904,6.12,194.13
+de:11000:900054102,U Kleistpark (Berlin),0,2499,4.65,193.75
+de:11000:900041201,U Konstanzer Str. (Berlin),0,1990,5.83,193.38
+de:11000:900100051,U Weinmeisterstr. (Berlin),0,2144,5.38,192.15
+de:11000:900012102,U Kochstr. (Checkpoint Charlie) (Berlin),0,1909,5.92,188.42
+de:11000:900054103,U Eisenacher Str. (Berlin),0,2389,4.56,181.70
+de:11000:900100019,U Oranienburger Tor (Berlin),0,1717,6.29,180.10
+de:11000:900007103,U Voltastr. (Berlin),0,1992,5.39,178.81
+de:11000:900040101,S Halensee (Berlin),0,1847,5.79,178.12
+de:11000:900022201,U Deutsche Oper (Berlin),0,1517,6.94,175.37
+de:11000:900100023,U Rosenthaler Platz (Berlin),0,2017,5.21,175.08
+de:11000:900023302,U Adenauerplatz (Berlin),0,1915,5.45,173.86
+de:11000:900009203,U Pankstr. (Berlin),0,1643,6.33,173.34
+de:11000:900056101,U Wittenbergplatz (Berlin),0,2005,5.15,172.20
+de:11000:900007110,U Bernauer Str. (Berlin),0,1965,5.21,170.62
+de:11000:900085203,U Residenzstr. (Berlin),0,1741,5.88,170.47
+de:11000:900100017,U Schillingstr. (Berlin),0,1877,5.37,167.99
+de:11000:900024202,U Wilmersdorfer Str. (Berlin),0,1882,5.29,165.97
+de:11000:900161002,U Tierpark (Berlin),0,2004,4.96,165.78
+de:11000:900041102,U Blissestr. (Berlin),0,1987,4.91,162.61
+de:11000:900063101,S Feuerbachstr. (Berlin),0,1638,5.89,160.84
+de:11000:900016101,U Gneisenaustr. (Berlin),0,1821,5.16,156.58
+de:11000:900013103,U Prinzenstr. (Berlin),0,1937,4.74,153.03
+de:11000:900078102,U Rathaus Neukölln (Berlin),0,1892,4.83,152.24
+de:11000:900100009,U Naturkundemuseum (Berlin),0,1555,5.82,150.82
+de:11000:900078103,U Karl-Marx-Str. (Berlin),0,1844,4.82,148.22
+de:11000:900100008,U Heinrich-Heine-Str. (Berlin),0,1384,6.28,144.87
+de:11000:900049202,S Sundgauer Str. (Berlin),0,924,9.12,140.45
+de:11000:900016202,U Südstern (Berlin),0,1743,4.82,140.12
+de:11000:900061102,U Friedrich-Wilhelm-Platz (Berlin),0,1091,7.67,139.50
+de:11000:900026207,S Westend (Berlin),0,1759,4.69,137.46
+de:11000:900120006,U Strausberger Platz (Berlin),0,1709,4.78,136.07
+de:11000:900024106,S Messe Nord/ZOB (Berlin),0,1722,4.67,134.15
+de:11000:900017102,U Platz der Luftbrücke (Berlin),0,1212,6.59,133.12
+de:11000:900100501,U Schwartzkopffstr. (Berlin),0,1452,5.41,130.86
+de:11000:900043201,U Güntzelstr. (Berlin),0,1606,4.72,126.24
+de:11000:900014101,U Görlitzer Bahnhof (Berlin),0,1575,4.77,125.12
+de:11000:900013101,U Moritzplatz (Berlin),0,1297,5.74,124.14
+de:11000:900008102,U Reinickendorfer Str. (Berlin),0,1393,5.28,122.57
+de:11000:900171005,U Biesdorf-Süd (Berlin),0,1735,4.10,118.50
+de:11000:900068101,U Paradestr. (Berlin),0,1148,6.14,117.44
+de:11000:900120025,U Weberwiese (Berlin),0,1604,4.38,117.22
+de:11000:900085104,U Paracelsus-Bad (Berlin),0,1477,4.75,116.91
+de:11000:900014102,U Schlesisches Tor (Berlin),0,1467,4.54,111.10
+de:11000:900120009,U Samariterstr. (Berlin),0,1548,4.28,110.33
+de:11000:900120008,U Frankfurter Tor (Berlin),0,1556,4.18,108.29
+de:11000:900057102,S+U Yorckstr. (Großgörschenstr.) (Berlin),0,1057,5.99,105.52
+de:12065:900200013,S Mühlenbeck-Mönchmühle,0,758,8.00,101.00
+de:11000:900057104,S Julius-Leber-Brücke (Berlin),0,1032,5.70,97.99
+de:11000:900009101,U Amrumer Str. (Berlin),0,1468,3.95,96.54
+de:11000:900016201,U Schönleinstr. (Berlin),0,977,5.61,91.43
+de:11000:900171006,U Elsterwerdaer Platz (Berlin),0,1465,3.74,91.35
+de:11000:900061101,U Walther-Schreiber-Platz (Berlin),0,825,6.56,90.20
+de:11000:900085105,S Alt-Reinickendorf (Berlin),0,1110,4.53,83.87
+de:11000:900049201,S Zehlendorf (Berlin),0,655,7.42,80.95
+de:11000:900100045,U Rotes Rathaus (Berlin),0,1216,3.89,78.80
+de:11000:900100015,U Klosterstr. (Berlin),0,910,5.11,77.44
+de:11000:900005252,U Mendelssohn-Bartholdy-Park (Berlin),0,1100,4.15,76.01
+de:11000:900086160,U Lindauer Allee (Berlin),0,1214,3.73,75.46
+de:11000:900100537,U Museumsinsel (Berlin),0,1247,3.33,69.22
+de:11000:900100012,U Hausvogteiplatz (Berlin),0,860,4.78,68.52
+de:11000:900009201,U Nauener Platz (Berlin),0,1200,3.40,68.09
+de:11000:900100016,U Rosa-Luxemburg-Platz (Berlin),0,775,5.19,67.02
+de:11000:900005201,U Kurfürstenstr. (Berlin),0,1058,3.76,66.30
+de:11000:900100014,U Märkisches Museum (Berlin),0,837,4.46,62.26
+de:11000:900100010,U Anton-Wilhelm-Amo-Str. (Berlin),0,887,4.05,59.94
+de:11000:900100013,U Spittelmarkt (Berlin),0,817,4.31,58.75
+de:11000:900043101,U Hohenzollernplatz (Berlin),0,858,4.03,57.62
+de:11000:900062203,U Schloßstr. (Berlin),0,574,5.51,52.74
+de:11000:900056104,U Bülowstr. (Berlin),0,922,3.17,48.79
+de:12065:900200012,S Schönfließ,0,479,5.83,46.58
+de:11000:900110005,U Senefelderplatz (Berlin),0,633,4.32,45.55
+de:11000:900050301,S Mexikoplatz (Berlin),0,417,6.47,44.96
+de:11000:900110006,U Eberswalder Str. (Berlin),0,546,4.42,40.23
+de:11000:900023202,U Augsburger Str. (Berlin),0,598,3.79,37.81
+de:11000:900079202,U Boddinstr. (Berlin),0,449,4.40,32.95
+de:11000:900050355,S Schlachtensee (Berlin),0,268,6.04,26.98
+de:11000:900079201,U Leinestr. (Berlin),0,438,3.45,25.21
+de:11000:900096410,U Rathaus Reinickendorf (Berlin),0,377,3.21,20.14
+de:12065:900200011,S Bergfelde,0,213,4.56,16.19
+de:11000:900054101,U Rathaus Schöneberg (Berlin),0,218,3.40,12.34
+de:11000:900130003,S Wollankstr. (Berlin),0,2091,0.29,10.17
+de:11000:900055101,U Viktoria-Luise-Platz (Berlin),0,154,3.27,8.40
+de:11000:900130011,U Vinetastr. (Berlin),0,235,2.13,8.33
+de:11000:900003254,U Bundestag (Berlin),0,196,1.57,5.12
+de:11000:900023301,U Uhlandstr. (Berlin),0,0,0.00,0.00
+de:11000:900025202,U Ruhleben (Berlin),0,0,0.00,0.00
+de:11000:900029101,S Spandau Bhf (Berlin),0,0,0.00,0.00
+de:11000:900029302,S+U Rathaus Spandau (Berlin),0,0,0.00,0.00
+de:11000:900050201,U Krumme Lanke (Berlin),0,0,0.00,0.00
+de:11000:900070301,U Alt-Mariendorf (Berlin),0,0,0.00,0.00
+de:11000:900083201,U Rudow (Berlin),0,0,0.00,0.00
+de:11000:900086102,U Kurt-Schumacher-Platz (Berlin),0,0,0.00,0.00
+de:11000:900151001,S Wartenberg (Berlin),0,0,0.00,0.00
+de:11000:900170004,S Ahrensfelde Bhf (Berlin),0,0,0.00,0.00
+de:11000:900175010,U Hönow (Berlin),0,0,0.00,0.00
+de:11000:900180003,S Spindlersfeld (Berlin),0,0,0.00,0.00
+de:12054:900230999,S Potsdam Hauptbahnhof,0,0,0.00,0.00
+de:12060:900350160,S Bernau Bhf,0,0,0.00,0.00
+de:12061:900260001,S Königs Wusterhausen Bhf,0,0,0.00,0.00
+de:12061:900260009,Flughafen BER,0,0,0.00,0.00
+de:12064:900320001,S Strausberg Nord,0,0,0.00,0.00
+de:12065:900200000,S Hennigsdorf Bhf,0,0,0.00,0.00
+de:12065:900200005,S Oranienburg Bhf,0,0,0.00,0.00
+de:12067:900310004,S Erkner Bhf,0,0,0.00,0.00
+de:12069:900220114,S Teltow Stadt,0,0,0.00,0.00
+de:12072:900245027,S Blankenfelde (TF) Bhf,0,0,0.00,0.00
